@@ -103,7 +103,7 @@ Minimum LP is permanent; dust may not redeem until both outputs are positive. Sl
 ## Engineering contributions
 Protocol-specific contracts, tests, mathematical model and documents were authored with AI assistance. OZ supplies ERC20, signatures, math and guard primitives; Foundry supplies execution/testing. The constant-product design follows [Uniswap V2 mechanics](https://docs.uniswap.org/whitepaper.pdf); this project does not claim to invent that model or reimplement the underlying signature libraries.
 
-Remaining release work: current end-to-end browser and chain settlement, reachable archive-fork execution, funded Base Sepolia deployment, source verification and hosted acceptance. Lending is maintained separately as D02. Personal mastery requires independent explanation and exercises.
+Release status: the [2026-11-09 acceptance record](docs/deployment/acceptance-2026-11-09.md) records a Base Sepolia deployment with nine deployment/setup receipts, five Sourcify exact matches, and local browser swap/LP acceptance. Hosted rendering passed separately. Fresh public-wallet swap and LP exit remain NOT RUN; optional archive-fork execution, independent review and owner mastery retain their separate gates. These are dated repository records, not fresh verification performed by this documentation update. Lending is maintained separately as D02.
 
 ## Hosted UI evidence
 
